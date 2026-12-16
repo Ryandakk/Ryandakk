@@ -1,16 +1,21 @@
-## Hi there 👋
+Hi, I'm Rayan 👋
 
-<!--
-**Ryandakk/Ryandakk** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a student at 42 Beirut, learning software engineering through hands-on projects in C and Python. I enjoy algorithms, simulations and figuring out how things work under the hood.
 
-Here are some ideas to get you started:
+🛠️ Languages & tools
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+C Python Git Linux Claude
+
+🚀 Featured projects
+Project	What it does	Language
+Fly-in	Routes and schedules a fleet of drones through a graph of zones in as few turns as possible	Python
+Codexion	Concurrency simulation with POSIX threads and mutexes, where coders share dongles to compile	C
+A-Maze-ing	Generates, solves and displays mazes in the terminal, with hex export	Python
+push_swap	Sorts integers using two stacks and a limited set of moves, aiming for the fewest operations	C
+📚 Foundations
+
+Libft · my own C standard library ft_printf · a printf rebuild using variadic functions get_next_line · reads a file one line at a time
+
+📫 Reach me
+
+Email: Rayandakroub8@gmail.com
